@@ -2,7 +2,6 @@
 
 A backend payment ledger service built with **Java 21**, **Spring Boot 3.4**, and **PostgreSQL 16** that models how real fintech systems prevent double-charges, race conditions, deadlocks, and lost money.
 
-> **Status:** Active build (Sprints 1–2 complete & verified; Sprints 3–5 in progress).
 
 ---
 
