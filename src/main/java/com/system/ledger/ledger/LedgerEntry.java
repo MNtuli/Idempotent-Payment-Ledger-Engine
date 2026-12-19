@@ -1,6 +1,7 @@
 package com.system.ledger.ledger;
 
 import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 
@@ -10,6 +11,7 @@ import java.util.UUID;
 @Entity
 @Table(name = "ledger_entries")
 @Getter
+@AllArgsConstructor
 @NoArgsConstructor
 public class LedgerEntry {
 
